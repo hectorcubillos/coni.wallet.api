@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.generic",
+  "teamIdentifier": "TEAMID",
+  "organizationName": "My Organization",
+  "description": "Generic Pass",
+  "serialNumber": "generic-000001",
+  "backgroundColor": "rgb(255,255,255)",
+  "foregroundColor": "rgb(0,0,0)",
+  "labelColor": "rgb(128,128,128)",
+  "logoText": "My Organization",
+  "generic": {
+    "primaryFields": [
+      {
+        "key": "name",
+        "label": "NAME",
+        "value": "John Doe"
+      }
+    ],
+    "secondaryFields": [],
+    "auxiliaryFields": [],
+    "backFields": [
+      {
+        "key": "info",
+        "label": "Information",
+        "value": "For more information visit our website."
+      }
+    ]
+  }
+}

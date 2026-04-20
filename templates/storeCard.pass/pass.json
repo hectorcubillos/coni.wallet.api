@@ -1,0 +1,66 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.storecard",
+  "teamIdentifier": "TEAMID",
+  "organizationName": "My Store",
+  "description": "Store Loyalty Card",
+  "serialNumber": "storecard-000001",
+  "backgroundColor": "rgb(0,120,80)",
+  "foregroundColor": "rgb(255,255,255)",
+  "labelColor": "rgb(180,240,210)",
+  "logoText": "My Store",
+  "storeCard": {
+    "primaryFields": [
+      {
+        "key": "balance",
+        "label": "POINTS",
+        "value": "0",
+        "changeMessage": "You now have %@ points!"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "memberName",
+        "label": "MEMBER",
+        "value": "John Doe"
+      },
+      {
+        "key": "tier",
+        "label": "TIER",
+        "value": "Silver"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "memberSince",
+        "label": "MEMBER SINCE",
+        "value": "2024"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "memberNumber",
+        "label": "Member Number",
+        "value": "0000000000"
+      },
+      {
+        "key": "rewardsInfo",
+        "label": "Rewards Program",
+        "value": "Earn 1 point for every $1 spent. Redeem 100 points for $1 off."
+      },
+      {
+        "key": "customerService",
+        "label": "Customer Service",
+        "value": "1-800-MY-STORE"
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "message": "storecard-000001",
+      "format": "PKBarcodeFormatQR",
+      "messageEncoding": "iso-8859-1",
+      "altText": "storecard-000001"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.eventticket",
+  "teamIdentifier": "TEAMID",
+  "organizationName": "My Organization",
+  "description": "Event Ticket",
+  "serialNumber": "event-000001",
+  "backgroundColor": "rgb(60,65,76)",
+  "foregroundColor": "rgb(255,255,255)",
+  "labelColor": "rgb(200,200,200)",
+  "logoText": "My Organization",
+  "eventTicket": {
+    "primaryFields": [
+      {
+        "key": "event",
+        "label": "EVENT",
+        "value": "Event Name"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "location",
+        "label": "LOCATION",
+        "value": "Venue Name"
+      },
+      {
+        "key": "date",
+        "label": "DATE",
+        "value": "Jan 1, 2025",
+        "dateStyle": "PKDateStyleShort",
+        "timeStyle": "PKDateStyleShort",
+        "isRelative": false
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "seat",
+        "label": "SEAT",
+        "value": "A1"
+      },
+      {
+        "key": "section",
+        "label": "SECTION",
+        "value": "General"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "terms",
+        "label": "Terms & Conditions",
+        "value": "This ticket is non-transferable. Valid for one-time entry only."
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "message": "event-000001",
+      "format": "PKBarcodeFormatQR",
+      "messageEncoding": "iso-8859-1",
+      "altText": "event-000001"
+    }
+  ]
+}

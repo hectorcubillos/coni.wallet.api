@@ -60,3 +60,24 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Apple certificates (never commit these)
+certificates/*.pem
+certificates/*.p12
+certificates/*.cer
+certificates/*.key
+
+# OS
+.DS_Store
+Thumbs.db

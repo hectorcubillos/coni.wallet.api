@@ -1,0 +1,58 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.coupon",
+  "teamIdentifier": "TEAMID",
+  "organizationName": "My Store",
+  "description": "Coupon",
+  "serialNumber": "coupon-000001",
+  "backgroundColor": "rgb(249,199,48)",
+  "foregroundColor": "rgb(0,0,0)",
+  "labelColor": "rgb(80,60,0)",
+  "logoText": "My Store",
+  "coupon": {
+    "primaryFields": [
+      {
+        "key": "offer",
+        "label": "DISCOUNT",
+        "value": "20% OFF"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "expires",
+        "label": "VALID UNTIL",
+        "value": "Dec 31, 2025",
+        "dateStyle": "PKDateStyleShort",
+        "timeStyle": "PKDateStyleNone",
+        "isRelative": false
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "conditions",
+        "label": "CONDITIONS",
+        "value": "Min purchase $50"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "terms",
+        "label": "Terms & Conditions",
+        "value": "Valid for a single use. Cannot be combined with other offers. No cash value."
+      },
+      {
+        "key": "storeLocations",
+        "label": "Store Locations",
+        "value": "Visit our website for store locations."
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "message": "coupon-000001",
+      "format": "PKBarcodeFormatCode128",
+      "messageEncoding": "iso-8859-1",
+      "altText": "coupon-000001"
+    }
+  ]
+}

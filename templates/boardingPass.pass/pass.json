@@ -1,0 +1,93 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.boardingpass",
+  "teamIdentifier": "TEAMID",
+  "organizationName": "My Airline",
+  "description": "Boarding Pass",
+  "serialNumber": "boarding-000001",
+  "backgroundColor": "rgb(22,93,175)",
+  "foregroundColor": "rgb(255,255,255)",
+  "labelColor": "rgb(180,210,255)",
+  "logoText": "My Airline",
+  "boardingPass": {
+    "transitType": "PKTransitTypeAir",
+    "headerFields": [
+      {
+        "key": "gate",
+        "label": "GATE",
+        "value": "A12"
+      },
+      {
+        "key": "boardingTime",
+        "label": "BOARDS",
+        "value": "14:30"
+      }
+    ],
+    "primaryFields": [
+      {
+        "key": "origin",
+        "label": "FROM",
+        "value": "JFK",
+        "semantics": {
+          "airportIATA": "JFK"
+        }
+      },
+      {
+        "key": "destination",
+        "label": "TO",
+        "value": "LAX",
+        "semantics": {
+          "airportIATA": "LAX"
+        }
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "passenger",
+        "label": "PASSENGER",
+        "value": "John Doe"
+      },
+      {
+        "key": "flightNumber",
+        "label": "FLIGHT",
+        "value": "AA 123"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "class",
+        "label": "CLASS",
+        "value": "Economy"
+      },
+      {
+        "key": "seat",
+        "label": "SEAT",
+        "value": "22B"
+      },
+      {
+        "key": "departureDate",
+        "label": "DATE",
+        "value": "Jan 1, 2025"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "baggageInfo",
+        "label": "Baggage Information",
+        "value": "1 checked bag included. Cabin baggage 10kg max."
+      },
+      {
+        "key": "confirmationNumber",
+        "label": "Confirmation",
+        "value": "ABC123"
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "message": "boarding-000001",
+      "format": "PKBarcodeFormatPDF417",
+      "messageEncoding": "iso-8859-1"
+    }
+  ]
+}
